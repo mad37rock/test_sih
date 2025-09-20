@@ -1,0 +1,4 @@
+product_name,platform,url,mrp_value,net_quantity_value,net_quantity_unit,manufacturer_name,country_of_origin,consumer_care_contact,image_url
+Coffee Classic,Amazon,https://www.amazon.in/dp/B08N5WRWNW,250,250,g,Classic Coffee Ltd,India,1800-123-456,http://example.com/image1.jpg
+Espresso Roast,Amazon,https://www.amazon.in/dp/B07HGQX123,300,200,g,Espresso Co,India,1800-987-654,http://example.com/image2.jpg
+Morning Brew,Amazon,https://amzn.in/d/0O4RsM2,150,100,g,Brew Masters,India,1800-111-222,http://example.com/image3.jpg
